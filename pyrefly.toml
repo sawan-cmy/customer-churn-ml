@@ -1,0 +1,21 @@
+project-includes = [
+    "api/**/*.py",
+    "src/**/*.py",
+    "tests/**/*.py",
+    "streamlit_app.py"
+]
+project-excludes = [
+    "venv/**",
+    ".venv/**",
+    "**/__pycache__/**",
+    ".pytest_cache/**",
+    ".pytest_tmp/**",
+    ".matplotlib_cache/**",
+    ".runtime_home/**",
+    ".tmp/**",
+    "logs/**",
+    "pytest-cache-files-*/**"
+]
+search-path = ["."]
+python-interpreter-path = "venv/Scripts/python.exe"
+python-version = "3.12"
